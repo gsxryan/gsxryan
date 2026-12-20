@@ -32,9 +32,9 @@ Python: [Diskmaster ICO image extractor](https://github.com/gsxryan/python-scrip
 - [Veriblock Installer, Migrator & Pool Dashboard Monitoring / Alerts](https://github.com/gsxryan/Powershell-Scripts/tree/master/Veriblock)
 
 **Unreleased Projects** \
--[ ] Ansible Scripts Orchestrating Unifi WPA supplicant Direct fiber ISP bypass, proxmox provisioning. \
--[ ] SaaS Cloud based application that crawls all local windows shortcuts, adding the ability to centralize deployment and inject user-experience improvements on launch.  Enables custom functionality and telemetry for shortcuts. \
--[ ] A mobile SD-WAN solution wrapped around Project NOMAD for live streaming, events, or other persistent connectivity.
+- [ ] Ansible Scripts Orchestrating Unifi WPA supplicant Direct fiber ISP bypass, proxmox provisioning. \
+- [ ] SaaS Cloud based application that crawls all local windows shortcuts, adding the ability to centralize deployment and inject user-experience improvements on launch.  Enables custom functionality and telemetry for shortcuts. \
+- [ ] A mobile SD-WAN solution wrapped around Project NOMAD for live streaming, events, or other persistent connectivity.
 
 **2027 Training Plan**
 
