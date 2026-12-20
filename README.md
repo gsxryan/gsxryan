@@ -7,6 +7,16 @@ I am currently digitally transforming many of the processes in my office lab uti
 
 The majority of Powershell, Bash, Batch were genuine personal creativity before AI was available.
 
+**2027 Training Plan**
+
+  **Purchased Locked-in Training**: Kubernetes: CKA, CKS
+
+    Azure Fundamentals AZ-900 MLS-0063
+    M365 Cert: Endpoint Administrator Associate (MD-102) MLS-0059
+    Microsoft Certified: Windows Server Administrator Associate AZ-802
+    Azure Virtual Desktop Specialty
+    HashiCorp Terraform Associate
+
 **Free Projects released**
 - [Road trip tool](https://gasolane.rcautomate.com) - Compare MPG efficiencies at current gas prices between fuel types
 - Drive Beyond Horizons - [Parts collector tool](https://dbhparts.rcautomate.com)
@@ -32,19 +42,9 @@ Python: [Diskmaster ICO image extractor](https://github.com/gsxryan/python-scrip
 - [Veriblock Installer, Migrator & Pool Dashboard Monitoring / Alerts](https://github.com/gsxryan/Powershell-Scripts/tree/master/Veriblock)
 
 **Unreleased Projects**
-- [ ] Ansible Scripts Orchestrating Unifi WPA supplicant Direct fiber ISP bypass, proxmox provisioning. \
-- [ ] SaaS Cloud based application that crawls all local windows shortcuts, adding the ability to centralize deployment and inject user-experience improvements on launch.  Enables custom functionality and telemetry for shortcuts. \
+- [ ] Ansible Scripts Orchestrating Unifi WPA supplicant Direct fiber ISP bypass, proxmox provisioning.
+- [ ] SaaS Cloud based application that crawls all local windows shortcuts, adding the ability to centralize deployment and inject user-experience improvements on launch.  Enables custom functionality and telemetry for shortcuts.
 - [ ] A mobile SD-WAN solution wrapped around Project NOMAD for live streaming, events, or other persistent connectivity.
-
-**2027 Training Plan**
-
-  **Purchased Locked-in Training**: Kubernetes: CKA, CKS
-
-    Azure Fundamentals AZ-900 MLS-0063
-    M365 Cert: Endpoint Administrator Associate (MD-102) MLS-0059
-    Microsoft Certified: Windows Server Administrator Associate AZ-802
-    Azure Virtual Desktop Specialty
-    HashiCorp Terraform Associate
 
 
 “Effective communication is the first step to automating problems away \
