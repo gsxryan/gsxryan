@@ -8,8 +8,8 @@ I am currently digitally transforming many of the processes in my office lab uti
 The majority of Powershell, Bash, Batch were genuine personal creativity before AI was available.
 
 **Free Projects released** \
-[Road trip tool](gasolane.rcautomate.com) - Compare MPG efficiencies at current gas prices between fuel types \
-Drive Beyond Horizons - [Parts collector tool](dbhparts.rcautomate.com)
+[Road trip tool](https://gasolane.rcautomate.com) - Compare MPG efficiencies at current gas prices between fuel types \
+Drive Beyond Horizons - [Parts collector tool](https://dbhparts.rcautomate.com)
 
 **Featured Scripting** \
 Powershell: [Library](https://github.com/gsxryan/Powershell-Scripts#sccm--mecm-misc-scripts)
